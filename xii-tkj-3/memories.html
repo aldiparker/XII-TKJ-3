@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Memories From Our Galaxy — XII TKJ 3</title>
+<meta name="description" content="Galeri kenangan XII TKJ 3 — setiap momen menjadi sebuah bintang.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ============ LOADING SCREEN ============ -->
+<div class="loader" id="loader">
+  <div class="loader__content">
+    <div class="loader__orbit">
+      <div class="loader__ring r1"></div>
+      <div class="loader__ring r2"></div>
+      <div class="loader__ring r3"></div>
+      <div class="loader__core"></div>
+    </div>
+    <div class="loader__title">XII TKJ 3</div>
+    <div class="loader__text">Loading memory archive...</div>
+    <div class="loader__bar"><div class="loader__bar-fill" id="loaderBar"></div></div>
+    <div class="loader__pct" id="loaderPct">0%</div>
+  </div>
+</div>
+
+<!-- ============ DEEP SPACE BACKDROP (variasi berbeda) ============ -->
+<div class="space-bg" aria-hidden="true">
+  <canvas id="stars-canvas"></canvas>
+  <div class="orbit-ring orbit-ring--1" style="top:50%; right:-260px;"></div>
+  <div class="orbit-ring orbit-ring--2" style="top:-100px; left:20%;"></div>
+  <div class="planet planet--saturn" style="top:auto; bottom:8%; right:6%; width:100px; height:100px;"></div>
+  <div class="planet planet--blue" style="top:20%; left:6%;"></div>
+</div>
+
+<!-- ============ NAVBAR ============ -->
+<header class="navbar" id="navbar">
+  <div class="navbar__inner">
+    <a href="index.html" class="navbar__logo"><span class="navbar__logo-dot"></span> XII TKJ 3</a>
+    <button class="navbar__toggle" id="navToggle" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="navbar__menu" id="navMenu">
+      <a href="index.html">Home</a>
+      <a href="index.html#command-center">Class</a>
+      <a href="schedule.html">Schedule</a>
+      <a href="memories.html" class="active">Memories</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ============ PAGE HERO ============ -->
+<section class="page-hero">
+  <div class="page-hero__inner">
+    <span class="section-eyebrow">Cosmic Memory Archive</span>
+    <h1 class="page-hero__title">Memories From Our Galaxy</h1>
+    <p class="page-hero__sub">Every moment becomes a star.</p>
+  </div>
+</section>
+
+<!-- ============ GALLERY ============ -->
+<section class="memories-gallery">
+  <div class="container">
+    <div class="gallery-grid" id="galleryGrid"><!-- diisi otomatis oleh memories.js --></div>
+  </div>
+</section>
+
+<!-- ============ LIGHTBOX ============ -->
+<div class="lightbox" id="lightbox">
+  <button class="lightbox__close" id="lightboxClose" aria-label="Tutup">✕</button>
+  <button class="lightbox__prev" id="lightboxPrev" aria-label="Sebelumnya">‹</button>
+  <button class="lightbox__next" id="lightboxNext" aria-label="Berikutnya">›</button>
+  <div class="lightbox__stage">
+    <div class="lightbox__frame" id="lightboxFrame"></div>
+    <div class="lightbox__caption" id="lightboxCaption"></div>
+  </div>
+</div>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer__logo">XII TKJ 3</div>
+    <div class="footer__tag">"Different Stars, One Galaxy."</div>
+    <nav class="footer__nav">
+      <a href="index.html">Home</a><a href="schedule.html">Schedule</a><a href="memories.html">Memories</a>
+    </nav>
+    <div class="footer__copy">© 2026 XII TKJ 3. All journeys reserved.</div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/memories.js"></script>
+</body>
+</html>

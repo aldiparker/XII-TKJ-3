@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mission Control — XII TKJ 3</title>
+<meta name="description" content="Jadwal piket kebersihan dan roster pelajaran mingguan XII TKJ 3.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ============ LOADING SCREEN ============ -->
+<div class="loader" id="loader">
+  <div class="loader__content">
+    <div class="loader__orbit">
+      <div class="loader__ring r1"></div>
+      <div class="loader__ring r2"></div>
+      <div class="loader__ring r3"></div>
+      <div class="loader__core"></div>
+    </div>
+    <div class="loader__title">XII TKJ 3</div>
+    <div class="loader__text">Syncing mission schedule...</div>
+    <div class="loader__bar"><div class="loader__bar-fill" id="loaderBar"></div></div>
+    <div class="loader__pct" id="loaderPct">0%</div>
+  </div>
+</div>
+
+<!-- ============ DEEP SPACE BACKDROP (variasi berbeda dari home) ============ -->
+<div class="space-bg" aria-hidden="true">
+  <canvas id="stars-canvas"></canvas>
+  <div class="orbit-ring orbit-ring--1" style="right:auto; left:-200px; top:10%;"></div>
+  <div class="orbit-ring orbit-ring--2" style="left:auto; right:-160px; top:55%;"></div>
+  <div class="planet planet--blue" style="top:16%; left:auto; right:10%;"></div>
+  <div class="planet planet--ember" style="top:70%; left:8%;"></div>
+</div>
+
+<!-- ============ NAVBAR ============ -->
+<header class="navbar" id="navbar">
+  <div class="navbar__inner">
+    <a href="index.html" class="navbar__logo"><span class="navbar__logo-dot"></span> XII TKJ 3</a>
+    <button class="navbar__toggle" id="navToggle" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="navbar__menu" id="navMenu">
+      <a href="index.html">Home</a>
+      <a href="index.html#command-center">Class</a>
+      <a href="schedule.html" class="active">Schedule</a>
+      <a href="memories.html">Memories</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ============ PAGE HERO ============ -->
+<section class="page-hero">
+  <div class="page-hero__inner">
+    <span class="section-eyebrow">Mission Control</span>
+    <h1 class="page-hero__title">Our Weekly Mission Schedule</h1>
+    <p class="page-hero__sub">Jadwal piket dan roster pelajaran XII TKJ 3 — terpantau, terjadwal, siap dijalankan.</p>
+  </div>
+</section>
+
+<!-- ============ CLEANING CREW — JADWAL PIKET ============ -->
+<section class="cleaning-crew">
+  <div class="container">
+    <div class="section-head">
+      <span class="section-eyebrow">Jadwal Piket</span>
+      <h2 class="section-title">Cleaning Crew</h2>
+      <p class="section-subtitle" style="margin:0 auto;">Lima hari, lima tim, satu kapal yang selalu bersih.</p>
+    </div>
+    <div class="piket-grid" id="piketGrid"><!-- diisi otomatis oleh schedule.js --></div>
+  </div>
+</section>
+
+<!-- ============ ACADEMIC ORBIT — ROSTER PELAJARAN ============ -->
+<section class="academic-orbit">
+  <div class="container">
+    <div class="section-head">
+      <span class="section-eyebrow">Roster Pelajaran</span>
+      <h2 class="section-title">Academic Orbit</h2>
+      <p class="section-subtitle" style="margin:0 auto;">Choose a day and discover our mission.</p>
+    </div>
+
+    <div class="day-tabs" id="dayTabs"><!-- diisi otomatis oleh schedule.js --></div>
+    <div class="roster-panel" id="rosterPanel"><!-- diisi otomatis oleh schedule.js --></div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer__logo">XII TKJ 3</div>
+    <div class="footer__tag">"Different Stars, One Galaxy."</div>
+    <nav class="footer__nav">
+      <a href="index.html">Home</a><a href="schedule.html">Schedule</a><a href="memories.html">Memories</a>
+    </nav>
+    <div class="footer__copy">© 2026 XII TKJ 3. All journeys reserved.</div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/schedule.js"></script>
+</body>
+</html>

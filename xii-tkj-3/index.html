@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>XII TKJ 3 — Our Journey Among The Stars</title>
+<meta name="description" content="Ruang digital kelas XII TKJ 3 — home, struktur kelas, dan 40 anggota kru dalam satu perjalanan galaksi.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ============ LOADING SCREEN ============ -->
+<div class="loader" id="loader">
+  <div class="loader__content">
+    <div class="loader__orbit">
+      <div class="loader__ring r1"></div>
+      <div class="loader__ring r2"></div>
+      <div class="loader__ring r3"></div>
+      <div class="loader__core"></div>
+    </div>
+    <div class="loader__title">XII TKJ 3</div>
+    <div class="loader__text">Preparing our galaxy...</div>
+    <div class="loader__bar"><div class="loader__bar-fill" id="loaderBar"></div></div>
+    <div class="loader__pct" id="loaderPct">0%</div>
+  </div>
+</div>
+
+<!-- ============ DEEP SPACE BACKDROP ============ -->
+<div class="space-bg" aria-hidden="true">
+  <canvas id="stars-canvas"></canvas>
+  <div class="orbit-ring orbit-ring--1"></div>
+  <div class="orbit-ring orbit-ring--2"></div>
+  <div class="planet planet--saturn"></div>
+  <div class="planet planet--blue"></div>
+  <div class="planet planet--ember"></div>
+</div>
+
+<!-- ============ NAVBAR ============ -->
+<header class="navbar" id="navbar">
+  <div class="navbar__inner">
+    <a href="index.html" class="navbar__logo"><span class="navbar__logo-dot"></span> XII TKJ 3</a>
+    <button class="navbar__toggle" id="navToggle" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="navbar__menu" id="navMenu">
+      <a href="index.html" class="active">Home</a>
+      <a href="index.html#command-center">Class</a>
+      <a href="schedule.html">Schedule</a>
+      <a href="memories.html">Memories</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="home">
+  <div class="hero__bg"></div>
+  <div class="hero__vignette"></div>
+  <div class="hero__content">
+    <div class="hero__eyebrow">// Class of 2026 · TKJ 3</div>
+    <h1 class="hero__title">XII TKJ 3</h1>
+    <p class="hero__subtitle">One Class. One Journey. Countless Memories.</p>
+    <p class="hero__desc">Selamat datang di ruang digital XII TKJ 3 — tempat 40 siswa, berbagai cerita, perjuangan, tawa, dan kenangan bertemu dalam satu perjalanan.</p>
+    <a href="#command-center" class="btn hero__cta" id="exploreBtn">Explore Our Class</a>
+  </div>
+  <div class="hero__scroll-hint"><span>SCROLL</span><span class="line"></span></div>
+</section>
+
+<!-- ============ COMMAND CENTER — STRUKTUR KELAS ============ -->
+<section class="command-center" id="command-center">
+  <div class="container">
+    <div class="section-head">
+      <span class="section-eyebrow">Struktur Organisasi</span>
+      <h2 class="section-title">Command Center</h2>
+      <p class="section-subtitle" style="margin:0 auto;">Kru inti yang menjaga kapal XII TKJ 3 tetap pada jalurnya.</p>
+    </div>
+    <div class="command-grid" id="commandGrid"><!-- diisi otomatis oleh main.js --></div>
+  </div>
+</section>
+
+<!-- ============ THE CREW — 40 SISWA ============ -->
+<section class="the-crew" id="the-crew">
+  <div class="container">
+    <div class="section-head">
+      <span class="section-eyebrow">Full Manifest</span>
+      <h2 class="section-title">The Crew</h2>
+      <p class="section-subtitle" style="margin:0 auto;">40 Souls, One Galaxy.</p>
+    </div>
+
+    <div class="crew-search-row">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+      <input type="text" id="crewSearch" placeholder="Cari anggota kru...">
+    </div>
+
+    <div class="student-grid" id="studentGrid"><!-- diisi otomatis oleh main.js --></div>
+  </div>
+</section>
+
+<!-- ============ STUDENT MODAL ============ -->
+<div class="modal-overlay" id="studentModalOverlay">
+  <div class="student-modal">
+    <button class="student-modal__close" id="modalClose" aria-label="Tutup">✕</button>
+    <div class="student-modal__avatar" id="modalAvatar"></div>
+    <div class="student-modal__id" id="modalId"></div>
+    <div class="student-modal__name" id="modalName"></div>
+    <p class="student-modal__meta" style="display:block; text-align:center;" id="modalInfo"></p>
+  </div>
+</div>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer__logo">XII TKJ 3</div>
+    <div class="footer__tag">"Different Stars, One Galaxy."</div>
+    <nav class="footer__nav">
+      <a href="index.html">Home</a><a href="schedule.html">Schedule</a><a href="memories.html">Memories</a>
+    </nav>
+    <div class="footer__copy">© 2026 XII TKJ 3. All journeys reserved.</div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
